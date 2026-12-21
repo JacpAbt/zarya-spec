@@ -1,0 +1,14 @@
+body { max-width: 50rem; margin: 0 auto; padding: 1rem; font-family: system-ui, sans-serif;
+  line-height: 1.5; color: #1a1a1a; background: #ffffff; }
+header, footer { font-size: 0.9rem; color: #444444; }
+header { border-bottom: 1px solid #cccccc; margin-bottom: 1.5rem; }
+footer { border-top: 1px solid #cccccc; margin-top: 2rem; }
+.site a { font-weight: 600; }
+.status, .note { background: #fff6dd; padding: 0.5rem 0.75rem; }
+a { color: #0b4f9c; }
+code { font-family: ui-monospace, monospace; font-size: 0.9em; }
+pre { background: #f4f4f4; padding: 0.75rem; overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 0.95rem; }
+th, td { border: 1px solid #cccccc; padding: 0.3rem 0.5rem; text-align: left; vertical-align: top; }
+th { background: #f4f4f4; }
+.term { border-top: 1px solid #e0e0e0; }

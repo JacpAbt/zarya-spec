@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zarya terms</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+<p class="site"><a href="../index.html">Zarya</a> ·
+<a href="../bundle-profile/0.2/index.html">Bundle profile 0.2</a> ·
+<a href="../terms/index.html">Terms</a></p>
+<p class="about">Zarya is an open-source project that links the test runs, requirements and verdicts of space hardware and packages them into signed evidence bundles.</p>
+<p class="status">Evidence bundle profile, version 0.2.1. This is a draft: before version 1.0
+the profile may still change in ways that break bundles written to it.</p>
+</header>
+<main>
+<h1>Terms</h1>
+<p>The few terms of the Zarya evidence bundle profile that schema.org does not offer. Each is an
+<code>rdf:Property</code> in the namespace <code>https://w3id.org/zarya/terms#</code>, written
+with the prefix <code>zarya:</code> in bundle metadata, and defined in the profile,
+<a href="../bundle-profile/0.2/index.html#4-the-ro-crate-metadata">section 4</a>.</p>
+<section class="term" id="recordType">
+<h2>recordType</h2>
+<p><code>https://w3id.org/zarya/terms#recordType</code></p>
+<p>The kind of Zarya record a file holds, as named in the Zarya schema (Run, Channel, Verdict, ...).</p>
+</section>
+<section class="term" id="removed">
+<h2>removed</h2>
+<p><code>https://w3id.org/zarya/terms#removed</code></p>
+<p>One kind of thing left out of the bundle, as a PropertyValue: the kind in name, how many in value.</p>
+</section>
+<section class="term" id="removedTotal">
+<h2>removedTotal</h2>
+<p><code>https://w3id.org/zarya/terms#removedTotal</code></p>
+<p>How many things were left out of the bundle in all; 0 states that nothing was removed.</p>
+</section>
+<section class="term" id="replacesBundle">
+<h2>replacesBundle</h2>
+<p><code>https://w3id.org/zarya/terms#replacesBundle</code></p>
+<p>The identifier of the bundle it replaces (ZR-F-109). Given on the root data entity when the bundle replaces one.</p>
+</section>
+<section class="term" id="sensitivityLabel">
+<h2>sensitivityLabel</h2>
+<p><code>https://w3id.org/zarya/terms#sensitivityLabel</code></p>
+<p>A sensitivity label set on a record in the bundle, as written. Every label of every record is listed.</p>
+</section>
+<section class="term" id="sharingConfirmation">
+<h2>sharingConfirmation</h2>
+<p><code>https://w3id.org/zarya/terms#sharingConfirmation</code></p>
+<p>The record of what a person confirmed before this bundle went to its recipient.</p>
+</section>
+<section class="term" id="specVersion">
+<h2>specVersion</h2>
+<p><code>https://w3id.org/zarya/terms#specVersion</code></p>
+<p>The specification version a record was written in; the same value as the record&#x27;s spec_version.</p>
+</section>
+
+</main>
+<footer>
+<p>The text of these pages is published under the
+<a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International licence (CC BY 4.0)</a>.
+The schemas and example files the profile describes are published under the
+<a href="https://www.apache.org/licenses/LICENSE-2.0">Apache License 2.0</a>.</p>
+</footer>
+</body>
+</html>
