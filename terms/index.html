@@ -9,10 +9,10 @@
 <body>
 <header>
 <p class="site"><a href="../index.html">Zarya</a> ·
-<a href="../bundle-profile/0.2/index.html">Bundle profile 0.2</a> ·
+<a href="../bundle-profile/0.4/index.html">Bundle profile 0.4</a> ·
 <a href="../terms/index.html">Terms</a></p>
 <p class="about">Zarya is an open-source project that links the test runs, requirements and verdicts of space hardware and packages them into signed evidence bundles.</p>
-<p class="status">Evidence bundle profile, version 0.2.1. This is a draft: before version 1.0
+<p class="status">Evidence bundle profile, version 0.4.0. This is a draft: before version 1.0
 the profile may still change in ways that break bundles written to it.</p>
 </header>
 <main>
@@ -20,7 +20,7 @@ the profile may still change in ways that break bundles written to it.</p>
 <p>The few terms of the Zarya evidence bundle profile that schema.org does not offer. Each is an
 <code>rdf:Property</code> in the namespace <code>https://w3id.org/zarya/terms#</code>, written
 with the prefix <code>zarya:</code> in bundle metadata, and defined in the profile,
-<a href="../bundle-profile/0.2/index.html#4-the-ro-crate-metadata">section 4</a>.</p>
+<a href="../bundle-profile/0.4/index.html#4-the-ro-crate-metadata">section 4</a>.</p>
 <section class="term" id="recordType">
 <h2>recordType</h2>
 <p><code>https://w3id.org/zarya/terms#recordType</code></p>
@@ -44,12 +44,12 @@ with the prefix <code>zarya:</code> in bundle metadata, and defined in the profi
 <section class="term" id="sensitivityLabel">
 <h2>sensitivityLabel</h2>
 <p><code>https://w3id.org/zarya/terms#sensitivityLabel</code></p>
-<p>A sensitivity label set on a record in the bundle, as written. Every label of every record is listed.</p>
+<p>A current sensitivity label of a record in the bundle, as written, or the confirmed label when no record has one. Every such label is listed.</p>
 </section>
 <section class="term" id="sharingConfirmation">
 <h2>sharingConfirmation</h2>
 <p><code>https://w3id.org/zarya/terms#sharingConfirmation</code></p>
-<p>The record of what a person confirmed before this bundle went to its recipient.</p>
+<p>The record files of every current SharingConfirmation this bundle was made under, one or more for each label (ZR-F-094).</p>
 </section>
 <section class="term" id="specVersion">
 <h2>specVersion</h2>
